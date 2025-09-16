@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:8000
+
+###
+
+# @name users
+post {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "username":"test1",
+    "password":"test1",
+    "email":"test1@gmail.com"
+}
+
+###
+
+# @name users/:id
+delete {{baseUrl}}/users/68c9b554d98fb65866fe5a08
+Content-Type: application/json
+
+{
+    "username":"test1",
+    "password":"test1",
+    "email":"test1@gmail.com"
+}
